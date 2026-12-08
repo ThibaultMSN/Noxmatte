@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="24" y1="16" x2="232" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1E24"/>
+      <stop offset="100%" stop-color="#111114"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="128" y1="42" x2="206" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <clipPath id="tileClip">
+      <rect x="16" y="16" width="224" height="224" rx="48"/>
+    </clipPath>
+    <clipPath id="leftHalf">
+      <rect x="16" y="16" width="112" height="224"/>
+    </clipPath>
+    <clipPath id="rightHalf">
+      <rect x="128" y="16" width="112" height="224"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base Studio Dark Tile -->
+  <rect x="16" y="16" width="224" height="224" rx="48" fill="url(#bgGrad)" stroke="#2E2E36" stroke-width="4"/>
+
+  <!-- Subtle Checkerboard on Right Half (Cutout Side) -->
+  <g clip-path="url(#tileClip)">
+    <g clip-path="url(#rightHalf)" opacity="0.22">
+      <rect x="128" y="24" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="176" y="24" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="152" y="48" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="200" y="48" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="128" y="72" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="176" y="72" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="152" y="96" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="200" y="96" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="128" y="120" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="176" y="120" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="152" y="144" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="200" y="144" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="128" y="168" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="176" y="168" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="152" y="192" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="200" y="192" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="128" y="216" width="24" height="24" fill="#A1A1AA"/>
+      <rect x="176" y="216" width="24" height="24" fill="#A1A1AA"/>
+    </g>
+
+    <!-- Original Background Tone on Left Half -->
+    <rect x="16" y="16" width="112" height="224" fill="#23232A" opacity="0.55"/>
+
+    <!-- Subject Silhouette (Left: Muted Slate) -->
+    <g clip-path="url(#leftHalf)">
+      <circle cx="128" cy="92" r="30" fill="#71717A"/>
+      <path d="M74 206C74 166 96 140 128 140C160 140 182 166 182 206V240H74V206Z" fill="#71717A"/>
+    </g>
+
+    <!-- Subject Silhouette (Right: Crisp Cutout with Electric Blue Gradient) -->
+    <g clip-path="url(#rightHalf)">
+      <circle cx="128" cy="92" r="30" fill="url(#accentGrad)"/>
+      <path d="M74 206C74 166 96 140 128 140C160 140 182 166 182 206V240H74V206Z" fill="url(#accentGrad)"/>
+    </g>
+  </g>
+
+  <!-- Central Before/After Split Line & Studio Handle -->
+  <line x1="128" y1="26" x2="128" y2="230" stroke="#3B82F6" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="128" cy="128" r="14" fill="#141416" stroke="#3B82F6" stroke-width="4"/>
+  <circle cx="128" cy="128" r="5" fill="#F4F4F5"/>
+</svg>
